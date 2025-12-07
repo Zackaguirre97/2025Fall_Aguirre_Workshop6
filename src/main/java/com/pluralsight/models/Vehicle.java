@@ -27,12 +27,13 @@ public class Vehicle {
     private String color;
     private int odometer;
     private BigDecimal price;
+    private boolean sold;
 
     /*
      * *** Const ***
      */
     // All args
-    public Vehicle(String vin, String year, String make, String model, String vehicleType, String color, int odometer, BigDecimal price) {
+    public Vehicle(String vin, String year, String make, String model, String vehicleType, String color, int odometer, BigDecimal price, boolean sold) {
         this.vin = vin;
         this.year = year;
         this.make = make;
@@ -41,6 +42,7 @@ public class Vehicle {
         this.color = color;
         this.odometer = odometer;
         this.price = price;
+        this.sold = sold;
     }
 
     /*
@@ -108,5 +110,13 @@ public class Vehicle {
 
     public void setPrice(BigDecimal price) {
         this.price = price;
+    }
+
+    public boolean isSold() {
+        return sold;
+    }
+
+    public void setSold(boolean sold) {
+        this.sold = sold;
     }
 }
